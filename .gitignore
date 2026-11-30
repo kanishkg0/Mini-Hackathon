@@ -1,0 +1,7 @@
+# Compiled C files
+*.exe
+*.o
+*.out
+
+# VS Code files
+.vscode/
